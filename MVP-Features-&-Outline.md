@@ -7,10 +7,14 @@ Tasks: View, create, update, assign, delete tasks from a project
 Teams: View, create, add, remove users from a team assigned to a project
 User Profiles: Make main page == user profile page with settings view/adjust up top, and tasks/project summary down below
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ### Bonus/Stretch
 Bonus: Comments on tasks
 Bonus: Calendar
 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### Future Implementation
 - TBD
