@@ -14,9 +14,9 @@
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features-&-Outline)
 
-[User Stories - TBC](#)
+[Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
-[Database Schema - TBC](#)
+[User Stories - TBC](#)
 
 [Routes Overview - TBC](#)
 
