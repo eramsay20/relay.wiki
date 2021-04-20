@@ -14,12 +14,12 @@
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features-&-Outline)
 
-[User Stories](#)
+[User Stories - TBC](#)
 
-[Database Schema](#)
+[Database Schema - TBC](#)
 
-[Routes Overview](#)
+[Routes Overview - TBC](#)
 
-[React Components Overview](#)
+[React Components Overview - TBC](#)
 
 
