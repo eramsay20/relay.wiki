@@ -1,0 +1,1 @@
+![Schema](https://lucid.app/publicSegments/view/9ca15c2b-a788-4e12-8de5-9a619b6d100d/image.png)
