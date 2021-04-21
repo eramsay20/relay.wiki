@@ -1,5 +1,3 @@
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 # Users 
 
 ## Visiting Pages (Unregistered, Unauthorized)
@@ -62,7 +60,6 @@ As a registered and unauthorized user, I want to be able to log in to the websit
  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a demo guest without signing up or logging in.
@@ -71,7 +68,6 @@ As an unregistered and unauthorized user, I would like an easy to find and clear
     - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
@@ -79,7 +75,6 @@ As a logged in user, I want to log out via an easy to find log out button on the
 ### While on any page of the site:
     - I can log out of my account and be redirected to the main page to keep my information secure.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Update User Preferences
@@ -101,7 +96,6 @@ As a logged in user I want to be able to register for an event I find interestin
       - After selecting the ticket amount, I can either register or cancel my registration process and be redirected back to the Event page
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Cancel an event registration
 As a logged in user, I want to be able to cancel an event Im already registered for
@@ -109,7 +103,6 @@ As a logged in user, I want to be able to cancel an event Im already registered 
   - The event card in my profile page should have a button to cancel registration
     - When clicked, I should see a notification to confirm whether I want to cancel my registration, from which I can continue or cancel
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 --------------------------------- STRETCH ---------------------------------------
