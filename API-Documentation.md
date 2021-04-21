@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 
 ### Task Comments
-- A logged in user may delete one of their own comments in a task list, removing it from the list of visible FauxComments without causing a refresh/redirect.
+- A logged in user may delete one of their own comments in a task list, removing it from the list of visible task comments without causing a refresh/redirect.
   - POST api/:project_id/:task_id/:comment_id
   - PUT api/:project_id/:task_id/:comment_id
   - DELETE api/:project_id/:task_id/:comment_id
