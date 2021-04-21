@@ -14,10 +14,9 @@ Coming Soon!
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features-&-Outline)
 
+[Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-[Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
 [User Stories - TBC](#)
 
