@@ -43,30 +43,30 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## Events
+## Projects
 
-### Register for an Event
-As a logged in user I want to be able to register for an event I find interesting
-- When I click on an event card its brings me to the related Event Page
-  - From the Event Page, I can easily locate a button to register for the event
-    - From the Registration page, I can select how many tickets I want and see my total cost to register
-      - After selecting the ticket amount, I can either register or cancel my registration process and be redirected back to the Event page
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-### Cancel an event registration
-As a logged in user, I want to be able to cancel an event Im already registered for
-- When I’m in my Profile page, I want to be able to see the events Im registered to attend
-  - The event card in my profile page should have a button to cancel registration
-    - When clicked, I should see a notification to confirm whether I want to cancel my registration, from which I can continue or cancel
+### Create a project
+As a logged in user I want to be able to create a new project from my home page
+- When I click on a button to create a new project:
+  - I am provided a form asking for the project name, a brief description and which team members to invite
+    - Upon confirmation of project creation, I want to be redirected to the new projects task list
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### Add Favorited Event to my Profile
-As a logged in user, I want to be able to find events Ive previously favorited
-- When I’m in my Profile page, I want to be able to see the events I favorited
-  - The event card in my profile page should have a button to remove from favorites
-    - When clicked, I should see a notification to confirm whether I want to remove the event from my favorites
+### View, add and remove tasks in a project
+As a logged in user, I want to be able to view my active tasks and projects from my home/profile page
+- When I click on a project from my profile page, it opens the projects tasks lisk
+  - While on the task list page for a given project, I want to be able to click a button to add a new task
+    - Clicking the button adds an empty row to the task list table, which I can then populate
+    - I should also be able to delete or complete a task with the click of a button
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+### Add comments to a project task (STRETCH GOAL)
+As a logged in user, I want to be able to click on a project task from the project task list
+- When clicked, a modal pops up with more details on a given task
+  - From within the modal, I want to be able to enter text in a text area field and click 'add comment' and/or the enter key to add a new comment to the task
+  - I should also be able to delete any comments I've added
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
