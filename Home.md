@@ -16,9 +16,9 @@ Coming Soon!
 
 [Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[User Stories](https://github.com/eramsay20/relay/wiki/User-Stories)
 
-[User Stories - TBC](#)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 [Routes Overview - TBC](#)
 
