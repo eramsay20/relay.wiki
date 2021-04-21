@@ -48,11 +48,11 @@
 ### Create, update and delete a project
 As a logged in user I want to be able to create a new project from my home page
 - When I click on a button to create a new project:
-  - I am provided a form asking for the project name, a brief description and which team members to invite
+  - I am provided a form asking for the project name, a brief description and team
     - Upon confirmation of project creation, I want to be redirected to the new projects task list
 - When inside the project task page, I should see a button to edit the project
-  - When clicked, I can update the project name, description and team member fields
-- When inside the project task page, I should a button to delete the project
+  - When clicked, I can update the project name, description and team
+- When inside the project task page, I should see a button to delete the project
   - When clicked, a alert/warning confirmation should display to confirm I wish to remove
     - When clicked, the project is deleted from DB and removed from all display areas dynamically
 
@@ -72,6 +72,23 @@ As a logged in user, I want to be able to click on a project task from the proje
 - When clicked, a modal pops up with more details on a given task
   - From within the modal, I want to be able to enter text in a text area field and click 'add comment' and/or the enter key to add a new comment to the task
   - I should also be able to delete any comments I've added
+
+
+## Teams
+
+### Create, update and delete a project
+As a logged in user I want to be able to click on a button to create a new team
+- When I click the button:
+  - A modal pops up with a form asking for team name, and a multi-select field to add/choose multiple people from pre-set list of members
+    - Upon submit confirmation, the modal closes
+      - New team name and members appear in sidebar under Teams section
+  - From the Teams sidebar, I have the ability to add team members to a team
+  - From the Teams sidebar, I have the ability to remove team members to a team
+  - From the Teams sidebar, I have the ability to remove the entire team
+  - Any changes to team are dynamic and do not require refresh
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
