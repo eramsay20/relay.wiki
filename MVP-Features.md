@@ -1,6 +1,3 @@
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-# MVP Features:
 ### Core
 - Projects: View, create, update, delete projects
 - Tasks: View, create, update, assign, delete tasks from a project
