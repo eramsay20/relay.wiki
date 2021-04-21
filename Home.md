@@ -12,7 +12,7 @@ Coming Soon!
 
 
 ## Planning Phase
-[MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features-&-Outline)
+[MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features)
 
 [Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
