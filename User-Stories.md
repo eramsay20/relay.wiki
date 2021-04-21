@@ -20,7 +20,6 @@ As an unregistered and unauthorized user, I want to be able to visit ebrite to b
   - As an unregistered user, when I click to register I am prompted to create an account with ebrite and must log in to continue
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Visiting Pages (Registered, Authorized)
 As a registered and signed in user, I want to be able to do everything an unregistered user can do, plus...
@@ -38,7 +37,6 @@ As a registered and signed in user, I want to be able to do everything an unregi
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for ebrite via a sign-up form.
@@ -51,7 +49,7 @@ As an unregistered and unauthorized user, I want to be able to sign up for ebrit
     - I would like ebrite to repopulate the form with my valid entries (except my password).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 ## Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
