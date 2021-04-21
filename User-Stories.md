@@ -74,6 +74,9 @@ As a logged in user, I want to be able to click on a project task from the proje
   - I should also be able to delete any comments I've added
 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ## Teams
 
 ### Create, update and delete a project
