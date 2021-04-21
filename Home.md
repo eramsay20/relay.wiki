@@ -18,10 +18,9 @@ Coming Soon!
 
 [User Stories](https://github.com/eramsay20/relay/wiki/User-Stories)
 
+[Frontend Routes](https://github.com/eramsay20/relay/wiki/Frontend-Route)
+
 [API Documentation](https://github.com/eramsay20/relay/wiki/API-Documentation)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-[Routes Overview - TBC](#)
-
 
