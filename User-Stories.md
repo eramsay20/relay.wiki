@@ -45,11 +45,16 @@
 
 ## Projects & Tasks
 
-### Create a project
+### Create, update and delete a project
 As a logged in user I want to be able to create a new project from my home page
 - When I click on a button to create a new project:
   - I am provided a form asking for the project name, a brief description and which team members to invite
     - Upon confirmation of project creation, I want to be redirected to the new projects task list
+- When inside the project task page, I should see a button to edit the project
+  - When clicked, I can update the project name, description and team member fields
+- When inside the project task page, I should a button to delete the project
+  - When clicked, a alert/warning confirmation should display to confirm I wish to remove
+    - When clicked, the project is deleted from DB and removed from all display areas dynamically
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
