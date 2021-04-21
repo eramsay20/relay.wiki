@@ -22,14 +22,19 @@
 - Logged in users are directed to their profile page which displays their fauxtweets.
 - Logged out users are directed to a page displaying several recent fauxtweets.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## 2. Hosting on Heroku
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## 3. Projects: 
 - View list of projects
 - Create a new project
 - Update a project name/team
 - Delete a project
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## 4. Tasks
 - View a list of tasks on a project
@@ -38,11 +43,15 @@
 - Assign team member to a task
 - Delete tasks from a project
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ## 5. Teams 
 - View team members for a project
 - Create a team within a project
 - Add users to a team
 - Remove users from a team
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## 6. User Profile Page
 - Make the main page after log in the logged in user's profile page 
