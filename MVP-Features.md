@@ -16,8 +16,8 @@
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
 - Users can't use any features without first logging in
-- Logged in users are directed to their profile page which displays their account settings as well as their active tasks/projects.
 - Logged out users are directed to a login landing page.
+- Logged in users are directed to their profile page which displays their account settings as well as their active tasks/projects.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
