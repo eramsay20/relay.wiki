@@ -24,5 +24,5 @@ TBC
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## /project_id/task_id. (task summary page / modal)
+## /project_id/task_id (task summary page / modal)
 TBC
