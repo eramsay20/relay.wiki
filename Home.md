@@ -9,10 +9,13 @@
 ## Live Project
 Coming Soon!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/relay/wiki/MVP-Features-&-Outline)
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 [Database Schema](https://github.com/eramsay20/relay/wiki/Databse-Schema)
 
