@@ -35,8 +35,8 @@
 
 ## Update User Preferences
 - As a logged in user on any page I can click a link to my Profile page in the navbar to view my settings.
-- While on my settings page 
-- I can update any of my required info or delete my account dynamically.
+  - While on my settings page 
+    - I can update any of my required info or delete my account dynamically.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
