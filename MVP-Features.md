@@ -25,7 +25,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 3. Projects: 
+## 3. Projects
 - View list of projects
 - Create a new project
 - Update a project name/team
