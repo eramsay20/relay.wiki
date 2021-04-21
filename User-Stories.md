@@ -3,17 +3,17 @@
 ## Visiting Pages (Unregistered, Unauthorized)
 As an unregistered and unauthorized user, I want to be able to visit ebrite to browse virtual events to attend.
 
-### Navigation Bar (site wide):
+### Navigation Bar (site wide)
   - Should show logo, search bar (placeholder, stretch), Log In, and Sign Up
 
-### Home Page:
+### Home Page
   - I want to see a welcome banner
   - I want to see a categories bar below the welcome banner with categories to choose from
     - I would like to be able to see upcoming events by default
   - I want to click on a category and dynamically see new event cards related to the given category
   - I want to be able to click directly on an event card to go directly to the related Event page.
 
-### Event page:
+### Event page
   - I would like to be able to see an overview summary of the event, image, title, host name, datetime, ticket price and registration link
   - As an unregistered user, when I click to register I am prompted to create an account with ebrite and must log in to continue
 
@@ -22,13 +22,13 @@ As an unregistered and unauthorized user, I want to be able to visit ebrite to b
 ## Visiting Pages (Registered, Authorized)
 As a registered and signed in user, I want to be able to do everything an unregistered user can do, plus...
 
-### Navigation Bar (site wide):
+### Navigation Bar (site wide)
   - Should show logo, search bar (placeholder, stretch), Profile, Logout
 
-### Event Page:
+### Event Page
   - After clicking to register for an event, I am immediately directed to a Registration page to select my ticket count, see my expense total and confirm my registration to the event
 
-### Profile Page: 
+### Profile Page
  - Show my account info, allow me to update it, or delete it entirely
  - Show my favorited events (STRETCH)
  - Show my registered events
@@ -54,8 +54,8 @@ As a registered and unauthorized user, I want to be able to log in to the websit
 
 ### When I'm on the login page (or modal):
 - I would like to be able to enter my email OR username (i.e. credentials) and password in a clearly laid out form with two fields and a Login button.
-  - I would like the website to log me in upon successful completion send me to the main page in a logged in state that distinctly confirms I am logged in by having different elements appear in the nav bar.
-  - When I enter and submit invalid data in the log-in form I would like the website to inform me I failed to pass validations
+- I would like the website to log me in upon successful completion send me to the main page in a logged in state that distinctly confirms I am logged in by having different elements appear in the nav bar.
+- When I enter and submit invalid data in the log-in form I would like the website to inform me I failed to pass validations
 - As an unregistered and unauthorized user who lands on the login page, I want to be able to click a link to sign up for an ebrite account.
  
 
@@ -65,7 +65,7 @@ As a registered and unauthorized user, I want to be able to log in to the websit
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a demo guest without signing up or logging in.
 
 ### When I'm on either the /signup or /login pages:
-    - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
+- I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -73,14 +73,14 @@ As an unregistered and unauthorized user, I would like an easy to find and clear
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
 ### While on any page of the site:
-    - I can log out of my account and be redirected to the main page to keep my information secure.
+- I can log out of my account and be redirected to the main page to keep my information secure.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Update User Preferences
 As a logged in user on any page I can click a link to my Profile page in the navbar to view my settings.
 ### While on my settings page 
-    - I can update any of my required info or delete my account dynamically.
+- I can update any of my required info or delete my account dynamically.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
