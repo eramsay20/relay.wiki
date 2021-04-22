@@ -63,8 +63,14 @@ root = {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## Font Types
+# Font Types
 
+### Font Family to Import:
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 </style>
+
+### CSS Rule Specification to Add:
+font-family: 'Roboto', sans-serif;
+
+
