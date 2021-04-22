@@ -18,6 +18,7 @@ This page displays a signup form.
 
 ## / (root, profile page)
 When logged in, this page displays the user's profile info, active tasks and projects.
+
 When not logged in, this page redirects to the login page.
 
 - GET /signup
