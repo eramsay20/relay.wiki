@@ -1,5 +1,24 @@
 # Color Palettes
 
+### ALL:
+root = {
+--CHARCOAL = #151b26;
+--CHARCOAL_HIGHLIGHT = #3a4049; 
+--GREY_TEXT = #cbd4db;
+--GREY_TEXT_LABELS = #6e7782;
+--WHITE = #ffffff; 
+--ORANGE_FADE = #fe9c2a;
+--RED_FADE= #fa5356; 
+--GOLD = #fbbc00;
+--SKY_BLUE = #19aaf5;
+--VIOLET = #786dff;
+--AQUA_GREEN = #25e9c8;
+--GREY_GRID = #cbd4db;
+--GREY_HIGHLIGHT= #f5f8f9;
+}
+
+
+
 ### SIDEBAR:
 * CHARCOAL = #151b26 (BACKGROUND)
 * CHARCOAL_HIGHLIGHT = #3a4049 (HIGHLIGHTED, SELECTED)
