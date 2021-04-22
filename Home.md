@@ -18,7 +18,7 @@ Coming Soon!
 
 [User Stories](https://github.com/eramsay20/relay/wiki/User-Stories)
 
-[Frontend Routes](https://github.com/eramsay20/relay/wiki/Frontend-Route)
+[Frontend Routes](https://github.com/eramsay20/relay/wiki/Frontend-Routes)
 
 [API Documentation](https://github.com/eramsay20/relay/wiki/API-Documentation)
 
