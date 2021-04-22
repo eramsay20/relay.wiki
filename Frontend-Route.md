@@ -23,3 +23,8 @@ When not logged in, this page redirects to the login page.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+
+## /:project_id
+This will load another project page for the user, but will need to be an API call and thus is included in the API documentation link
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
