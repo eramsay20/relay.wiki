@@ -19,10 +19,3 @@ TBC
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## /project_id  (project task list page)
-TBC
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-## /project_id/task_id (task summary page / modal)
-TBC
