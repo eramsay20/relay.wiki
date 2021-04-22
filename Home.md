@@ -22,5 +22,7 @@ Coming Soon!
 
 [API Documentation](https://github.com/eramsay20/relay/wiki/API-Documentation)
 
+[CSS Style Guide](https://github.com/eramsay20/relay/wiki/CSS-Style-Guide)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
