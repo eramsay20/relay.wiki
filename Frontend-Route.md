@@ -2,6 +2,7 @@
 
 ## /login
 This page displays a log in form
+
 - GET /login
 - POST /login
 
@@ -9,13 +10,17 @@ This page displays a log in form
 
 ## /signup
 This page displays a signup form.
+
 - GET /signup
 - POST /signup
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## / (root, profile page)
-TBC
+When logged in, this page displays the user's profile info, active tasks and projects.
+When not logged in, this page redirects to the login page.
+
+- GET /signup
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
