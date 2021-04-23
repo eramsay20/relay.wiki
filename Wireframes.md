@@ -1,8 +1,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# Initial Mockups
-
 ## 1. Login / Splash Page
 - When users first land at the root domain and are not logged in, they are redirected to the login/splash page below
 - Users will see fields to enter their email and password to login
