@@ -4,7 +4,10 @@
 # Initial Mockups
 
 ## 1. Login / Splash Page
-- ADD CONTEXT
+- When users first land at the root domain and are not logged in, they are redirected to the login/splash page below
+- Users will see fields to enter their email and password to login
+- Users will have an option to sign up if they do not yet have an account that directs then to a sign up form instead
+- Users will have an option to log in as a demo user
 
 ![Splash](https://github.com/eramsay20/relay/blob/master/assets/login_splash.png?raw=true)
 
@@ -19,9 +22,7 @@
 ![Project](https://github.com/eramsay20/relay/blob/master/assets/project_task_table.png?raw=true)
 
 ## 4. Task Modal
-  - Shows the users account settings info with ability to update/delete account
-  - Shows section that renders all events user have favorited
-  - Shows section that renders all events user has registered for
+  - ADD CONTEXT
 
 ![Task](https://github.com/eramsay20/relay/blob/master/assets/task_modal.png?raw=true)
 
