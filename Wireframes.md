@@ -11,7 +11,7 @@
 ## 2. Home Page
 - ADD CONTEXT
 
-![Event Page](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/event-page.png?raw=true)
+![Home](https://github.com/eramsay20/relay/blob/master/assets/home_profile.png?raw=true)
 
 ## 3. Project Page
   - Dropdown select for qty of tickets
