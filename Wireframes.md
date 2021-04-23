@@ -6,7 +6,7 @@
 ## 1. Login / Splash Page
 - ADD CONTEXT
 
-![Main page screenshot](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/main-page.png?raw=true)
+![Splash](https://github.com/eramsay20/relay/blob/master/assets/login_splash.png?raw=true)
 
 ## 2. Home Page
 - ADD CONTEXT
