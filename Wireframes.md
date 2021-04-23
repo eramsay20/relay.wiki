@@ -14,11 +14,9 @@
 ![Home](https://github.com/eramsay20/relay/blob/master/assets/home_profile.png?raw=true)
 
 ## 3. Project Page
-  - Dropdown select for qty of tickets
-  - Display price per ticket and total
-  - Have buttons to register or cancel (redirect back to event page)
+  - ADD CONTEXT
 
-![Registration](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/registration-form.png?raw=true)
+![Project](https://github.com/eramsay20/relay/blob/master/assets/project_task_table.png?raw=true)
 
 ## 5. Profile Page (REQ AUTH)
   - Shows the users account settings info with ability to update/delete account
