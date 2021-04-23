@@ -22,6 +22,8 @@ Coming Soon!
 
 [API Documentation](https://github.com/eramsay20/relay/wiki/API-Documentation)
 
+[Wireframes](https://github.com/eramsay20/relay/wiki/Wireframes)
+
 [CSS Style Guide](https://github.com/eramsay20/relay/wiki/CSS-Style-Guide)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
