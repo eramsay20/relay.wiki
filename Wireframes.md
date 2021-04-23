@@ -18,12 +18,12 @@
 
 ![Project](https://github.com/eramsay20/relay/blob/master/assets/project_task_table.png?raw=true)
 
-## 5. Profile Page (REQ AUTH)
+## 4. Task Modal
   - Shows the users account settings info with ability to update/delete account
   - Shows section that renders all events user have favorited
   - Shows section that renders all events user has registered for
 
-![Users Preferences Page screenshot](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/user-profile.png?raw=true)
+![Task](https://github.com/eramsay20/relay/blob/master/assets/task_modal.png?raw=true)
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
