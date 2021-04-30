@@ -42,11 +42,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 The goal of this week long, full-stack project was to have 4 fully functional core MVP features finished, which include:  
-
+- Profile Page - create a profile page for a logged in user to view their tasks and projects
+- Teams - allow for the creation, updating and deletion of teams on the platform 
 - Projects - allow users the ability to create, remove and update the status of a project
 - Tasks - allow users the ability to create, remove and update the status of a project
-- Teams - allow for the creation, updating and deletion of teams on the platform that can be assigned to projects
-- Profile Page - create a profile page for a logged in user to view their tasks and projects
 
 In addition to the core features above, we were able to implement the following bonus features:
 
@@ -62,15 +61,15 @@ When a user first tries to navigate to Relay, they are auto redirected to a logi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### Main/Profile Page 
+### Main/Profile Page (MVP Req #1 & #2)
 When logged in, the user sees their profile page as their 'home' page. In it they can view a summary of their tasks, personal projects and projects for which they subscribe to as a team member. From the profile page a user can create a new project, as well as navigate to all existing projects they have permission to engage with. The sidebar on the left side of the screen allows them to add, update and remove teams from the platform. This sider is available on all pages when in a logged-in state to allow for easy team CRUD functionality. 
 
 ![Profile/Main](#)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### Main Page - Body - Event Card Display (MVP reqs #1 & #2)
-Below the welcome banner, Eventbrite lists a number of hoverable categories, which when clicked will dynamically update the event cards displayed below it. I was also able to implement this feature, leveraging a Category table and categoryId on the Events table. By pulling in all events from my database (include Category) and into my event slice of state, I was able to grab the categories from my events and leverage useState to adjust the selected category depending on what the user selects. I also added a similar blue highlight and hover css properties as the main website. 
+### Project Page - (MVP Req #3 & #4)
+When a user clicks on a project card from their Profile page, they are dynamically routed to the respective Project page via NavLinks in React. The Project page renders a new view showing a project header with the title and status, as well as a task table outlining all the tasks for the given project. The project header houses a small checkmark which when clicked will toggle and update the status of the project dynamically. At the bottom of the task table there is a form disguised as another table row. When filled out, a user can hit the enter key or press the green plus button on the left of the row to add the new task to the table in real time. 
 
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-card-display.png?raw=true)
 
