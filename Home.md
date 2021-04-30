@@ -31,27 +31,36 @@
 
 ------------------- NEW CONTENT HERE -------------------
 
-![banner](https://github.com/eramsay20/eBrite/blob/master/wiki-resources/eBrite-banner-1.png?raw=true)
+![banner](https://github.com/eramsay20/relay/blob/master/assets/relay_banner_1.png?raw=true)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Project Overview
 
-***[e.brite](https://ebrite-app.herokuapp.com/)*** is a clone of eventbrite.com that focuses on connecting people through virtual, online events. Users come to the site to find free and paid virtual events including concerts, online gaming or networking activities. The goal of this week long, full-stack project was to have 3 fully functional core MVP features finished. 
+***[relay](https://ebrite-app.herokuapp.com/)*** is a clone of asana.com that focuses on helping teams manage projects and task delegation across team members. Users can create new projects and assign tasks to members of the team assigned to a given project. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-The MVP requirements and stretch goals I was able to meet in my weeklong time allotment are as follows:
+The goal of this week long, full-stack project was to have 4 fully functional core MVP features finished, which include:  
 
 ### Core
-- Events - display clickable event cards with summary info
-- Categories - have multiple categories to choose from
-- Registration (tickets) - ability to register for an event
-- Bookmarks - allow users to save bookmarks/favorites events they are interested in
+- Projects - allow users the ability to create, remove and update the status of a project
+- Tasks - allow users the ability to create, remove and update the status of a project
+- Teams - allow for the creation, updating and deletion of teams on the platform that can be assigned to projects
+- Profile Page - create a profile page for a logged in user to view their tasks and projects
+
+In addition to the core features above, we were able to implement the following bonus features:
 
 ### Bonus/Stretch
-- Search Functionality
-- Refactor all forms (login, signup, event registration) into popup modals
+- Comments - allow users to view, create, update and delete comments on a specific task within a project
+- Refactor all forms into popup modals
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+### Login/Signup/Splash Pages 
+When a user first tries to navigate to Relay, they are auto redirected to a login splash page to sign into their account or sign up for a new one. This behavior mirrors Asana, in that a user can only view projects and tasks that they have permission to view. There is no public asana display without first creating an account, so we leverage the same design. The exception is that we've created an additional Demo User log in button so others can test the functionality of the site. 
+
+![Splash](#)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
