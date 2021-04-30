@@ -43,7 +43,6 @@
 
 The goal of this week long, full-stack project was to have 4 fully functional core MVP features finished, which include:  
 
-### Core
 - Projects - allow users the ability to create, remove and update the status of a project
 - Tasks - allow users the ability to create, remove and update the status of a project
 - Teams - allow for the creation, updating and deletion of teams on the platform that can be assigned to projects
@@ -51,7 +50,6 @@ The goal of this week long, full-stack project was to have 4 fully functional co
 
 In addition to the core features above, we were able to implement the following bonus features:
 
-### Bonus/Stretch
 - Comments - allow users to view, create, update and delete comments on a specific task within a project
 - Refactor all forms into popup modals
 
@@ -64,10 +62,10 @@ When a user first tries to navigate to Relay, they are auto redirected to a logi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### Main Page - Header - Banner & Nav
-From the images below, you'll see I tried to closely mirror Eventbrites live website in terms of display and user experience. With regards to the top half of the main page, I used an online color dropping tool to deduce eventbrites exact hex color patterns for use accross my site. I also used a premium Canva account to recreate the welcome image banner in a similar style. The nav bar features a custom logo that redirects to the home page, a search bar, login/signup modals when not logged in and profile/signout options when logged in. 
+### Main/Profile Page 
+When logged in, the user sees their profile page as their 'home' page. In it they can view a summary of their tasks, personal projects and projects for which they subscribe to as a team member. From the profile page a user can create a new project, as well as navigate to all existing projects they have permission to engage with. The sidebar on the left side of the screen allows them to add, update and remove teams from the platform. This sider is available on all pages when in a logged-in state to allow for easy team CRUD functionality. 
 
-![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/main.png?raw=true)
+![Profile/Main](#)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
